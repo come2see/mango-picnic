@@ -4,6 +4,7 @@
 app:
   # Optional: auto-filled by `add` (positive integer App ID when bound to an existing app)
   # Required, max 50 characters
+  id: "7722780547264839700"
   name: "Mango Picnic REL02 different"
   # Required, max 80 characters
   slogan: "Keep a running count, one tap at a time."
