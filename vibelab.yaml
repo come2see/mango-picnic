@@ -7,7 +7,7 @@ app:
   id: "7722780547264610324"
   name: "Mango Picnic"
   # Required, max 80 characters
-  slogan: "Keep a running count, one tap at a time."
+  slogan: "Keep count with a tap."
   # Required, max 1000 characters
   description: "Mango Picnic is a simple tap counter. Start at zero and tap Add 1 to increase the number on screen."
   # Required, select exactly 1 preset content tag key (avoid vibelab_server_all_apps_type_other when a specific tag applies):
@@ -36,9 +36,9 @@ app:
 
 version:
   # Required, max 50 characters (e.g. "1.0.0")
-  name: "0.1.0"
+  name: "0.1.1"
   # Required, max 1000 characters
-  notes: "Initial release of Mango Picnic. Tap Add 1 to increase the counter."
+  notes: "Counter changes are now announced when a screen reader is active."
 
 build:
   # Required: https://github.com/<owner>/<repo>
